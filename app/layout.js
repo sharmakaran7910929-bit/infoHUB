@@ -4,6 +4,7 @@ import "./globals.css";
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
 import Script from "next/script";
+import GreetingLayout from "../components/GreetingLayout";
 
 
 const geistSans = Geist({
@@ -108,8 +109,10 @@ export default function RootLayout({ children }) {
     >
       <body className="flex min-h-full flex-col">
         <Navbar />
-
-        <main className="flex-1">{children}</main>
+        <GreetingLayout>
+ <main className="flex-1">{children}</main>
+        </GreetingLayout>
+       
  {/* Google Analytics 4 */}
 
         {/* Google Analytics 4 */}
