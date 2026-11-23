@@ -168,7 +168,7 @@ export default function GreetingLayout({ children }) {
 
       {/* LEFT GREETING CARD */}
       {showGreeting && (
-        <div className="pointer-events-none fixed left-4 top-32 z-40 hidden min-[1700px]:block">
+        <div className="pointer-events-none fixed left-4 top-32 z-40 hidden min-[1300px]:block">
           <div className="pointer-events-auto w-[190px]">
             <GreetingCard
               side="left"
