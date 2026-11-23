@@ -477,27 +477,27 @@ export default function SearchEngineMarketingPage() {
         </div>
       </section>
 
-      {/* WHAT YOU WILL UNDERSTAND — IMMEDIATELY AFTER HERO */}
-      <section id="understand" className="scroll-mt-24">
-        <SectionHeading
-          icon={Target}
-          eyebrow="Navigate This Guide"
-          title="What You Will Understand"
-          description="Explore the important parts of Search Engine Marketing and Google Ads. Select any topic to jump directly to its explanation."
-        />
+    {/* WHAT YOU WILL UNDERSTAND — IMMEDIATELY AFTER HERO */}
+<section id="understand" className="hidden sm:block scroll-mt-24">
+  <SectionHeading
+    icon={Target}
+    eyebrow="Navigate This Guide"
+    title="What You Will Understand"
+    description="Explore the important parts of Search Engine Marketing and Google Ads. Select any topic to jump directly to its explanation."
+  />
 
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {topics.map((topic) => (
-            <UnderstandCard
-              key={topic.id}
-              icon={topic.icon}
-              title={topic.title}
-              description={topic.description}
-              href={`#${topic.id}`}
-            />
-          ))}
-        </div>
-      </section>
+  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+    {topics.map((topic) => (
+      <UnderstandCard
+        key={topic.id}
+        icon={topic.icon}
+        title={topic.title}
+        description={topic.description}
+        href={`#${topic.id}`}
+      />
+    ))}
+  </div>
+</section>
 
       {/* SEM BASICS */}
       <section id="sem-basics" className="scroll-mt-24">
