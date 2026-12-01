@@ -214,12 +214,7 @@ const navItems = [
         icon: Camera,
         description: "Security cameras and solutions",
       },
-      {
-        title: "Share Market",
-        href: "/share-market",
-        icon: TrendingUp,
-        description: "Stocks and market insights",
-      },
+      
       {
         title: "Smartphones",
         href: "/smartphone",

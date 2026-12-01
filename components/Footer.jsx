@@ -1,3 +1,4 @@
+import Image from "next/image";
 
 import Link from "next/link";
 import {
@@ -51,11 +52,7 @@ const practicalGuides = [
     href: "/cctv-problem",
     icon: Camera,
   },
-  {
-    label: "Share Market",
-    href: "/share-market",
-    icon: TrendingUp,
-  },
+ 
   {
     label: "Smartphones",
     href: "/smartphone",
@@ -146,9 +143,14 @@ export default function Footer() {
               aria-label="PriceTag HUB home"
               className="inline-flex items-center gap-3"
             >
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-700 to-indigo-700 text-sm font-bold tracking-wide text-white shadow-lg shadow-blue-200">
-                PH
-              </div>
+              <Image
+                            src="/main.png"
+                            alt="PriceTag HUB"
+                            width={44}
+                            height={44}
+                            priority
+                            className="h-11 w-11 rounded-xl object-contain"
+                          />
 
               <div>
                 <p className="text-xl font-bold tracking-tight text-slate-950">
