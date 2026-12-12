@@ -29,6 +29,7 @@ import {
   Clock,
   MapPin,
 } from "lucide-react";
+import AdSlot from '../../../components/AdSlot'
 
 export const metadata = {
   title:
@@ -311,7 +312,7 @@ export default function SoleProprietorshipPage() {
         </section>
 
         {/* Ownership And Control */}
-
+<AdSlot />
         <section className="space-y-6">
           <SectionHeading
             id="ownership"
@@ -511,7 +512,7 @@ export default function SoleProprietorshipPage() {
         </section>
 
         {/* Key Features */}
-
+<AdSlot />
         <section className="space-y-6">
           <SectionHeading
             id="features"
@@ -720,7 +721,7 @@ export default function SoleProprietorshipPage() {
         </section>
 
         {/* Comparison */}
-
+<AdSlot />
         <section className="space-y-6">
           <SectionHeading
             id="comparison"
