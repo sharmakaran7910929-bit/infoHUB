@@ -268,14 +268,56 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="flex flex-col gap-4 border-t border-slate-200 py-6 sm:flex-row sm:items-center sm:justify-between">
+        
+{/* Bottom Bar */}
+<div className="flex flex-col gap-5 border-t border-slate-200 py-6 sm:flex-row sm:items-center sm:justify-between">
 
-          <p className="text-xs leading-5 text-slate-500">
-            © 2026 PriceTag HUB. All rights reserved.
-          </p>
+  <p className="text-xs leading-5 text-slate-500">
+    © {2026} PriceTag HUB. All rights reserved.
+  </p>
 
-         
-        </div>
+  <nav
+    aria-label="Legal and company information"
+    className="flex flex-wrap items-center gap-x-5 gap-y-3"
+  >
+    <Link
+      href="/about-us"
+      className="text-xs text-slate-500 transition hover:text-blue-700"
+    >
+      About Us
+    </Link>
+
+    <Link
+      href="/contact-us"
+      className="text-xs text-slate-500 transition hover:text-blue-700"
+    >
+      Contact Us
+    </Link>
+
+    <Link
+      href="/privacy-policy"
+      className="text-xs text-slate-500 transition hover:text-blue-700"
+    >
+      Privacy Policy
+    </Link>
+
+    <Link
+      href="/terms-and-conditions"
+      className="text-xs text-slate-500 transition hover:text-blue-700"
+    >
+      Terms & Conditions
+    </Link>
+
+    <Link
+      href="/disclaimer"
+      className="text-xs text-slate-500 transition hover:text-blue-700"
+    >
+      Disclaimer
+    </Link>
+  </nav>
+
+</div>
+
 
       </div>
     </footer>
