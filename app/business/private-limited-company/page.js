@@ -1,4 +1,4 @@
-
+import AdSlot from '../../../components/AdSlot'
 import Link from "next/link";
 import {
   Building2,
@@ -457,7 +457,7 @@ export default function PrivateLimitedCompanyPage() {
             business payments.
           </InfoBox>
         </section>
-
+<AdSlot />
         {/* LEGAL IDENTITY */}
         <section id="identity" className="scroll-mt-8 pt-14">
           <SectionTitle
@@ -651,7 +651,7 @@ export default function PrivateLimitedCompanyPage() {
             </p>
           </div>
         </section>
-
+<AdSlot />
         {/* LIABILITY */}
         <section id="liability" className="scroll-mt-8 pt-14">
           <SectionTitle
@@ -907,7 +907,7 @@ export default function PrivateLimitedCompanyPage() {
             </div>
           </div>
         </section>
-
+<AdSlot />
         {/* DOCUMENTS */}
         <section id="documents" className="scroll-mt-8 pt-14">
           <SectionTitle
@@ -1191,7 +1191,7 @@ export default function PrivateLimitedCompanyPage() {
             ))}
           </div>
         </section>
-
+<AdSlot />
         {/* DISADVANTAGES */}
         <section id="limitations" className="scroll-mt-8 pt-14">
           <SectionTitle

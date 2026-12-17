@@ -108,8 +108,7 @@ export default function RootLayout({ children }) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
-        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5463127119113943"
-     crossorigin="anonymous"></script>
+        
         <Navbar />
         <GreetingLayout>
  <main className="flex-1">{children}</main>

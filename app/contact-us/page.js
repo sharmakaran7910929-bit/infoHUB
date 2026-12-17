@@ -8,7 +8,7 @@ export const metadata = {
     "Contact PriceTag HUB for general enquiries, feedback, content corrections, suggestions, and other website-related questions.",
 };
 
-const CONTACT_EMAIL = "YOUR_OFFICIAL_EMAIL@example.com";
+const CONTACT_EMAIL = "support@pricetag.co.in";
 
 export default function ContactUsPage() {
   return (
