@@ -1169,62 +1169,7 @@ export default function OperationsManagementPage() {
           </p>
         </section>
 
-        {/* RELATED TOPICS */}
-        <section className="mt-12 border-t border-slate-200 pt-9">
-          <h2 className="text-xl font-bold text-slate-900">
-            Explore Related Areas of Business Management
-          </h2>
-          <p className="mt-2 text-sm leading-6 text-slate-500">
-            Continue exploring the wider management discipline.
-          </p>
-
-          <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            <Link
-              href="/business/strategic-management"
-              className="group rounded-xl border border-slate-200 p-4 transition hover:border-blue-300 hover:bg-blue-50"
-            >
-              <h3 className="font-bold text-slate-900 group-hover:text-blue-700">
-                Strategic Management
-              </h3>
-              <p className="mt-2 text-sm text-slate-500">
-                How organizations set direction and make long-term decisions.
-              </p>
-              <span className="mt-3 flex items-center gap-2 text-sm font-bold text-blue-700">
-                Explore <ArrowRight size={15} />
-              </span>
-            </Link>
-
-            <Link
-              href="/business/management"
-              className="group rounded-xl border border-slate-200 p-4 transition hover:border-blue-300 hover:bg-blue-50"
-            >
-              <h3 className="font-bold text-slate-900 group-hover:text-blue-700">
-                Management Fundamentals
-              </h3>
-              <p className="mt-2 text-sm text-slate-500">
-                Understand how organizations coordinate people and resources.
-              </p>
-              <span className="mt-3 flex items-center gap-2 text-sm font-bold text-blue-700">
-                Explore <ArrowRight size={15} />
-              </span>
-            </Link>
-
-            <Link
-              href="/business"
-              className="group rounded-xl border border-slate-200 p-4 transition hover:border-blue-300 hover:bg-blue-50"
-            >
-              <h3 className="font-bold text-slate-900 group-hover:text-blue-700">
-                Business & Management
-              </h3>
-              <p className="mt-2 text-sm text-slate-500">
-                Explore business concepts, functions and organizational ideas.
-              </p>
-              <span className="mt-3 flex items-center gap-2 text-sm font-bold text-blue-700">
-                Explore <ArrowRight size={15} />
-              </span>
-            </Link>
-          </div>
-        </section>
+       
 
       </div>
     </main>
