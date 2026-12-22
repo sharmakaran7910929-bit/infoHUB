@@ -190,7 +190,7 @@ export default function BusinessAnalyticsPage() {
                 Business{" "}
                 <span className="text-blue-600">Analytics</span>
                 <span className="block mt-2 text-gray-900">
-                  Turning Data Into Better Decisions
+                  Turning Data Into  <span className="text-blue-600">Better Decisions</span>
                 </span>
               </h1>
 
