@@ -172,17 +172,7 @@ export default function BusinessAnalyticsPage() {
       {/* Main centered content */}
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
 
-        {/* Breadcrumb */}
-        <nav
-          aria-label="Breadcrumb"
-          className="flex flex-wrap items-center gap-2 py-5 text-sm text-gray-500"
-        >
-          <a href="/" className="hover:text-blue-600">Home</a>
-          <span>/</span>
-          <a href="/business" className="hover:text-blue-600">Business</a>
-          <span>/</span>
-          <span className="text-gray-700">Business Analytics</span>
-        </nav>
+        
 
         {/* Hero */}
         <section className="relative overflow-hidden rounded-3xl border border-blue-100 bg-gradient-to-br from-white via-blue-50 to-sky-100 px-5 py-10 sm:px-9 sm:py-14 lg:px-12">
