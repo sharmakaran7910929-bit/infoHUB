@@ -167,7 +167,7 @@ const metrics = [
 
 export default function BusinessAnalyticsPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-800">
+    <main className="min-h-screen bg-white text-gray-800 m-5">
 
       {/* Main centered content */}
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
