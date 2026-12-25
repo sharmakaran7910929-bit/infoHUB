@@ -30,6 +30,7 @@ import {
   Workflow,
   Zap,
 } from "lucide-react";
+import AdSlot from '../../../components/AdSlot'
 
 export const metadata = {
   title: "What Is Business Intelligence? Meaning, Process, Examples & Uses",
@@ -533,7 +534,7 @@ export default function BusinessIntelligencePage() {
             </p>
           </div>
         </section>
-
+<AdSlot />
         {/* HOW IT WORKS */}
         <section id="how-it-works" className="mt-16 scroll-mt-24 sm:mt-20">
           <div className="max-w-4xl">
@@ -825,7 +826,7 @@ export default function BusinessIntelligencePage() {
             business intelligence setup may use several tools together.
           </p>
         </section>
-
+<AdSlot />
         {/* APPLICATIONS */}
         <section id="applications" className="mt-16 scroll-mt-24 sm:mt-20">
           <div className="max-w-4xl">
