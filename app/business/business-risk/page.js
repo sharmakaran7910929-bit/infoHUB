@@ -41,6 +41,7 @@ import {
   TriangleAlert,
   Network,
 } from "lucide-react";
+import AdSlot from "../../../components/AdSlot";
 
 export const metadata = {
   title: "Business Risk: Types, Assessment, Examples & Management",
@@ -576,7 +577,7 @@ export default function BusinessRiskPage() {
         </section>
 
         {/* IMPORTANCE */}
-
+<AdSlot/>
         <section id="why-business-risk-matters" className="scroll-mt-8 pt-16">
           <SectionHeading
             eyebrow="Business Protection And Decision Making"
@@ -939,7 +940,7 @@ export default function BusinessRiskPage() {
         </section>
 
         {/* MANAGEMENT PROCESS */}
-
+<AdSlot />
         <section id="risk-management-process" className="scroll-mt-8 pt-16">
           <SectionHeading
             eyebrow="Turning Awareness Into Preparation"
@@ -1368,7 +1369,7 @@ export default function BusinessRiskPage() {
         </section>
 
         {/* FINAL VISUALIZATION */}
-
+<AdSlot/>
         <section id="risk-visualization" className="scroll-mt-8 pt-16">
           <SectionHeading
             eyebrow="Think Like A Business Owner"

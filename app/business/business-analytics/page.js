@@ -27,6 +27,7 @@ import {
   Wallet,
   Workflow,
 } from "lucide-react";
+import AdSlot from "../../../components/AdSlot";
 
 export const metadata = {
   title: "Business Analytics: Meaning, Methods & Applications",
@@ -420,7 +421,7 @@ export default function BusinessAnalyticsPage() {
             </p>
 
           </section>
-
+<AdSlot />
           {/* Problem */}
           <section id="problem" className="scroll-mt-24">
 
@@ -755,7 +756,7 @@ export default function BusinessAnalyticsPage() {
             </div>
 
           </section>
-
+<AdSlot />
           {/* Applications */}
           <section id="applications" className="scroll-mt-24">
 
@@ -1027,7 +1028,7 @@ export default function BusinessAnalyticsPage() {
             </p>
 
           </section>
-
+<AdSlot />
           {/* Limitations */}
           <section id="limitations" className="scroll-mt-24">
 

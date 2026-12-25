@@ -36,6 +36,7 @@ import {
   Cog,CalendarClock,
 Trash2,
 } from "lucide-react";
+import AdSlot from "../../../components/AdSlot";
 
 export const metadata = {
   title: "Operations Management: How Businesses Run Efficiently | PriceTag HUB",
@@ -396,7 +397,7 @@ export default function OperationsManagementPage() {
             challenges.
           </RealityNote>
         </section>
-
+<AdSlot/>
         {/* RESOURCE TO RESULTS */}
         <section id="resources-to-results" className="scroll-mt-8 mt-20">
           <SectionHeading
@@ -804,7 +805,7 @@ export default function OperationsManagementPage() {
             productivity improvement may damage the business in the long run.
           </RealityNote>
         </section>
-
+<AdSlot/>
         {/* LEAN */}
         <section id="lean-management" className="scroll-mt-8 mt-20">
           <SectionHeading

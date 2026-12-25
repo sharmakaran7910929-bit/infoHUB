@@ -32,6 +32,7 @@ import {
   Route,
   Sparkles,
 } from "lucide-react";
+import AdSlot from "../../../components/AdSlot";
 
 export const metadata = {
   title: "Business Analyst: Role, Skills, Responsibilities & Real-World Work",
@@ -490,7 +491,7 @@ export default function BusinessAnalystPage() {
         </section>
 
         {/* PROBLEM */}
-
+<AdSlot/>
         <section id="business-problem" className="scroll-mt-8 pt-16">
           <SectionHeading
             eyebrow="Why Organizations Need This Role"
@@ -660,7 +661,7 @@ export default function BusinessAnalystPage() {
         </section>
 
         {/* REAL WORLD EXAMPLES */}
-
+<AdSlot/>
         <section id="real-world-examples" className="scroll-mt-8 pt-16">
           <SectionHeading
             eyebrow="Applied Business Analysis"
@@ -1008,7 +1009,7 @@ export default function BusinessAnalystPage() {
         </section>
 
         {/* FINAL VISUALIZATION */}
-
+<AdSlot/>
         <section id="final-visualization" className="scroll-mt-8 pt-16">
           <SectionHeading
             eyebrow="Think Like A Business Analyst"
