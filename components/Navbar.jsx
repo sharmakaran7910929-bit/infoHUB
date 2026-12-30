@@ -38,6 +38,7 @@ import {
   Flame,
   Users,
 } from "lucide-react";
+import BrandStatement from "./BrandStatement";
 
 const navItems = [
   {
@@ -249,30 +250,30 @@ export default function Navbar() {
 
           {/* Brand */}
           <Link
-            href="/"
-            onClick={closeMobileMenu}
-            className="flex shrink-0 items-center gap-3"
-            aria-label="PriceTag HUB home"
-          >
-            <Image
-              src="/main.png"
-              alt="PriceTag HUB"
-              width={44}
-              height={44}
-              priority
-              className="h-11 w-11 rounded-xl object-contain"
-            />
+  href="/"
+  onClick={closeMobileMenu}
+  className="flex shrink-0 items-center gap-3"
+  aria-label="PriceTag HUB home"
+>
+  <Image
+    src="/main.png"
+    alt="PriceTag HUB"
+    width={44}
+    height={44}
+    priority
+    className="h-11 w-11 rounded-xl object-contain"
+  />
 
-            <div>
-              <div className="text-lg font-bold leading-tight tracking-tight text-slate-950">
-                PriceTag HUB
-              </div>
+  <div>
+    <div className="text-lg font-bold leading-tight tracking-tight text-slate-950">
+      PriceTag HUB
+    </div>
 
-              <div className="mt-1 text-[10px] font-normal uppercase tracking-[0.16em] text-slate-400">
-                Knowledge, organized.
-              </div>
-            </div>
-          </Link>
+    <div className="mt-1 text-[10px] font-normal uppercase tracking-[0.16em] text-slate-400">
+      <BrandStatement />
+    </div>
+  </div>
+</Link>
 
           {/* Desktop Navigation */}
           <nav
