@@ -28,6 +28,7 @@ import {
   Send,
   LockKeyhole,
 } from "lucide-react";
+import AdSlot from '../../../components/AdSlot'
 
 export const metadata = {
   title:
@@ -465,7 +466,7 @@ export default function HowCloudComputingWorksPage() {
               ))}
             </div>
           </section>
-
+<AdSlot />
           {/* Social media photo upload */}
           <section>
             <SectionHeading
@@ -707,7 +708,7 @@ export default function HowCloudComputingWorksPage() {
               </div>
             </div>
           </section>
-
+<AdSlot />
           {/* Many users */}
           <section>
             <SectionHeading

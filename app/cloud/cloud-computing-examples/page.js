@@ -28,6 +28,7 @@ import {
   Image,
   Search,
 } from "lucide-react";
+import AdSlot from "../../../components/AdSlot";
 
 export const metadata = {
   title: "Cloud Computing Examples | Real-Life Uses of Cloud Services",
@@ -594,7 +595,7 @@ export default function CloudComputingExamplesPage() {
           <ExampleCard key={example.id} example={example} />
         ))}
       </section>
-
+<AdSlot />
       {/* Common idea */}
       <section className="border-y border-blue-100 bg-gradient-to-br from-blue-50 via-white to-sky-50">
         <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-16">

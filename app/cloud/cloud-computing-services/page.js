@@ -21,6 +21,7 @@ import {
   Zap,
   KeyRound,
 } from "lucide-react";
+import AdSlot from "../../../components/AdSlot";
 
 export const metadata = {
   title: "Cloud Computing Services | IaaS, PaaS, SaaS and More",
@@ -763,7 +764,7 @@ export default function CloudComputingServicesPage() {
           </div>
         </div>
       </section>
-
+<AdSlot />
       {/* THREE SERVICE MODELS */}
       <section className="border-y border-slate-200 bg-slate-50">
         <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
@@ -878,7 +879,7 @@ export default function CloudComputingServicesPage() {
           </div>
         </div>
       </section>
-
+<AdSlot />
       {/* COMPUTING */}
       <section className="mx-auto max-w-6xl space-y-7 px-5 py-14 sm:px-8 sm:py-16">
         <SectionHeading
@@ -961,7 +962,7 @@ export default function CloudComputingServicesPage() {
       <section className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
         <ServiceCard service={supportingServices[6]} />
       </section>
-
+<AdSlot />
       {/* ADDITIONAL SERVICES */}
       <section className="border-y border-slate-200 bg-gradient-to-br from-blue-50 via-white to-violet-50">
         <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
