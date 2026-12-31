@@ -769,7 +769,35 @@ export default function CloudComputingExamplesPage() {
           </div>
         </section>
 
-      
+        {/* RELATED TOPICS */}
+        <section className="mt-16 border-t border-slate-200 pt-10">
+          <SectionHeading eyebrow="Continue Learning">
+            Explore Related Cloud Computing Topics
+          </SectionHeading>
+
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {learningLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="group rounded-2xl border border-slate-200 bg-white p-5 transition-colors hover:border-blue-300 hover:bg-blue-50/50"
+              >
+                <div className="flex items-center justify-between gap-3">
+                  <h3 className="text-base font-bold text-slate-900 group-hover:text-blue-700">
+                    {link.title}
+                  </h3>
+                  <ArrowRight
+                    size={18}
+                    className="shrink-0 text-slate-400 group-hover:text-blue-600"
+                  />
+                </div>
+                <p className="mt-2 text-sm leading-6 text-slate-600">
+                  {link.description}
+                </p>
+              </Link>
+            ))}
+          </div>
+        </section>
       </div>
     </main>
   );
