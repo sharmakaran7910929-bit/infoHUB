@@ -1,43 +1,29 @@
 
 import Link from "next/link";
 import {
-  Youtube,
   Facebook,
-  Video,
   MessageCircle,
-  ThumbsUp,
-  UserPlus,
-  Users,
-  CalendarCheck,
-  Clock,
-  ClipboardList,
+  CheckCircle2,
+  ArrowRight,
   Cloud,
   Smartphone,
   Monitor,
   Wifi,
   Upload,
   Play,
-  CheckCircle2,
-  ArrowRight,
-  Database,
-  RefreshCw,
-  ShieldCheck,
   AlertCircle,
   FileText,
-  Bell,
   Building2,
   Laptop,
   Globe,
-  UserCheck,
-  CalendarDays,
-  Download,
-  Share2,
-  Eye,
-  HardDrive,
+  CalendarCheck,
+  Clock,
+  ShieldCheck,
 } from "lucide-react";
 
 export const metadata = {
-  title: "Cloud Computing Examples: YouTube, Facebook & HRMS Explained | PriceTag HUB",
+  title:
+    "Cloud Computing Examples: YouTube, Facebook & HRMS Explained | PriceTag HUB",
   description:
     "Understand cloud computing through real-world examples like watching YouTube, uploading videos, Facebook interactions, online file access and employee HRMS attendance and leave management.",
 };
@@ -45,27 +31,27 @@ export const metadata = {
 const learningLinks = [
   {
     title: "What Is Cloud Computing?",
-    href: "/cloud-computing/",
+    href: "/cloud/cloud-computing/",
     description: "Understand the basic concept.",
   },
   {
     title: "How Cloud Computing Works",
-    href: "/how-cloud-computing-works/",
+    href: "/cloud/how-cloud-computing-works/",
     description: "Understand how online services respond to users.",
   },
   {
     title: "Types Of Cloud Computing",
-    href: "/types-of-cloud-computing/",
+    href: "/cloud/types-of-cloud-computing/",
     description: "Explore the different cloud environments.",
   },
   {
     title: "Cloud Computing Services",
-    href: "/cloud-computing-services/",
+    href: "/cloud/cloud-computing-services/",
     description: "Understand the services businesses use.",
   },
   {
     title: "IaaS Vs PaaS Vs SaaS",
-    href: "/iaas-vs-paas-vs-saas/",
+    href: "/cloud/iaas-vs-paas-vs-saas/",
     description: "Compare the three service models.",
   },
 ];
@@ -74,7 +60,7 @@ const examples = [
   {
     number: "01",
     title: "Watching Videos On YouTube",
-    icon: Youtube,
+    icon: Play,
     color: "red",
     situation:
       "You open YouTube on your phone, search for a video and press Play.",
@@ -216,9 +202,11 @@ function SectionHeading({ eyebrow, children, description }) {
           {eyebrow}
         </p>
       )}
+
       <h2 className="text-2xl font-bold tracking-tight text-slate-950 sm:text-3xl">
         {children}
       </h2>
+
       {description && (
         <p className="mt-3 max-w-3xl text-base leading-7 text-slate-600">
           {description}
@@ -250,6 +238,7 @@ function ExampleCard({ example }) {
               EXAMPLE {example.number}
             </span>
           </div>
+
           <h3 className="text-xl font-bold text-slate-950">
             {example.title}
           </h3>
@@ -279,6 +268,7 @@ function ExampleCard({ example }) {
           <p className="mb-3 text-sm font-bold text-slate-800">
             What You Actually Do
           </p>
+
           <div className="space-y-2">
             {example.actions.map((action) => (
               <div key={action} className="flex items-start gap-2">
@@ -286,7 +276,9 @@ function ExampleCard({ example }) {
                   size={17}
                   className="mt-1 shrink-0 text-blue-600"
                 />
-                <p className="text-sm leading-6 text-slate-700">{action}</p>
+                <p className="text-sm leading-6 text-slate-700">
+                  {action}
+                </p>
               </div>
             ))}
           </div>
@@ -361,6 +353,7 @@ export default function CloudComputingExamplesPage() {
                       Connected through online services
                     </p>
                   </div>
+
                   <div className="rounded-xl bg-blue-100 p-2 text-blue-700">
                     <Cloud size={24} />
                   </div>
@@ -368,15 +361,13 @@ export default function CloudComputingExamplesPage() {
 
                 <div className="grid grid-cols-2 gap-3">
                   <div className="rounded-2xl bg-red-50 p-4 text-center">
-                    <Youtube
-                      size={27}
-                      className="mx-auto text-red-600"
-                    />
+                    <Play size={27} className="mx-auto text-red-600" />
                     <p className="mt-2 text-sm font-bold text-slate-800">
                       YouTube
                     </p>
                     <p className="mt-1 text-xs text-slate-500">Videos</p>
                   </div>
+
                   <div className="rounded-2xl bg-indigo-50 p-4 text-center">
                     <Facebook
                       size={27}
@@ -385,8 +376,11 @@ export default function CloudComputingExamplesPage() {
                     <p className="mt-2 text-sm font-bold text-slate-800">
                       Facebook
                     </p>
-                    <p className="mt-1 text-xs text-slate-500">Social posts</p>
+                    <p className="mt-1 text-xs text-slate-500">
+                      Social posts
+                    </p>
                   </div>
+
                   <div className="rounded-2xl bg-emerald-50 p-4 text-center">
                     <CalendarCheck
                       size={27}
@@ -397,6 +391,7 @@ export default function CloudComputingExamplesPage() {
                     </p>
                     <p className="mt-1 text-xs text-slate-500">Attendance</p>
                   </div>
+
                   <div className="rounded-2xl bg-amber-50 p-4 text-center">
                     <FileText
                       size={27}
@@ -423,6 +418,7 @@ export default function CloudComputingExamplesPage() {
                       Phone
                     </span>
                   </div>
+
                   <div className="flex items-center gap-2 rounded-xl bg-slate-100 px-3 py-2">
                     <Laptop size={19} className="text-slate-600" />
                     <span className="text-xs font-bold text-slate-700">
@@ -431,6 +427,7 @@ export default function CloudComputingExamplesPage() {
                   </div>
                 </div>
               </div>
+
               <p className="mt-3 text-center text-xs text-slate-500">
                 Illustrative view of everyday cloud-based activities
               </p>
@@ -438,15 +435,17 @@ export default function CloudComputingExamplesPage() {
           </div>
         </section>
 
-        {/* WHAT YOU WILL UNDERSTAND - DESKTOP ONLY */}
+        {/* WHAT YOU WILL UNDERSTAND */}
         <section className="mt-8 hidden rounded-2xl border border-slate-200 bg-white p-6 shadow-sm md:block">
           <div className="mb-4">
             <p className="text-sm font-bold uppercase tracking-wider text-blue-600">
               Your Learning Guide
             </p>
+
             <h2 className="mt-1 text-xl font-bold text-slate-950">
               What You Will Understand
             </h2>
+
             <p className="mt-2 text-sm leading-6 text-slate-600">
               Use these links to jump directly to the part you want to explore.
             </p>
@@ -492,6 +491,7 @@ export default function CloudComputingExamplesPage() {
               office application. You used a digital service without needing
               to manage the technology behind it.
             </p>
+
             <p>
               Cloud computing is one of the technologies that makes many such
               online services possible. It allows users and organizations to
@@ -499,6 +499,7 @@ export default function CloudComputingExamplesPage() {
               instead of depending only on resources available on their own
               devices.
             </p>
+
             <p>
               The easiest way to understand it is to look at what people
               actually do with these services.
@@ -537,9 +538,11 @@ export default function CloudComputingExamplesPage() {
                 <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-100 text-blue-700">
                   <Smartphone size={29} />
                 </div>
+
                 <h3 className="mt-3 text-base font-bold text-slate-900">
                   1. You Take An Action
                 </h3>
+
                 <p className="mt-2 text-sm leading-6 text-slate-600">
                   Watch, upload, comment, share or submit a request.
                 </p>
@@ -549,9 +552,11 @@ export default function CloudComputingExamplesPage() {
                 <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-purple-100 text-purple-700">
                   <Cloud size={29} />
                 </div>
+
                 <h3 className="mt-3 text-base font-bold text-slate-900">
                   2. An Online Service Responds
                 </h3>
+
                 <p className="mt-2 text-sm leading-6 text-slate-600">
                   The service makes the requested content or function
                   available.
@@ -562,9 +567,11 @@ export default function CloudComputingExamplesPage() {
                 <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-100 text-emerald-700">
                   <Monitor size={29} />
                 </div>
+
                 <h3 className="mt-3 text-base font-bold text-slate-900">
                   3. You Get The Result
                 </h3>
+
                 <p className="mt-2 text-sm leading-6 text-slate-600">
                   Watch the video, see the post or check the submitted
                   information.
@@ -576,11 +583,15 @@ export default function CloudComputingExamplesPage() {
               <span className="rounded-full bg-white px-4 py-2 shadow-sm">
                 Your Device
               </span>
+
               <ArrowRight size={17} />
+
               <span className="rounded-full bg-white px-4 py-2 shadow-sm">
                 Online Service
               </span>
+
               <ArrowRight size={17} />
+
               <span className="rounded-full bg-white px-4 py-2 shadow-sm">
                 Your Result
               </span>
@@ -607,6 +618,7 @@ export default function CloudComputingExamplesPage() {
                   It Does Not Mean Everything Is Online
                 </h3>
               </div>
+
               <p className="mt-3 text-sm leading-7 text-slate-700">
                 A phone can still store photographs, documents and downloaded
                 videos locally. Cloud access and local storage can work
@@ -621,6 +633,7 @@ export default function CloudComputingExamplesPage() {
                   It Does Not Mean Internet Is Never Needed
                 </h3>
               </div>
+
               <p className="mt-3 text-sm leading-7 text-slate-700">
                 Many cloud-based activities require an internet connection. If
                 the connection is unavailable, some online functions may stop
@@ -635,6 +648,7 @@ export default function CloudComputingExamplesPage() {
                   It Does Not Automatically Mean Complete Privacy
                 </h3>
               </div>
+
               <p className="mt-3 text-sm leading-7 text-slate-700">
                 Online services have their own account, access and privacy
                 controls. Users should understand what they share and who can
@@ -649,6 +663,7 @@ export default function CloudComputingExamplesPage() {
                   It Does Not Guarantee Every Service Is Always Available
                 </h3>
               </div>
+
               <p className="mt-3 text-sm leading-7 text-slate-700">
                 Online platforms can experience maintenance, interruptions or
                 technical problems. Cloud-based services are not immune to
@@ -673,10 +688,12 @@ export default function CloudComputingExamplesPage() {
                 <div className="rounded-xl bg-white p-3 text-blue-700 shadow-sm">
                   <Building2 size={27} />
                 </div>
+
                 <div>
                   <p className="text-sm text-blue-700">
                     A Simple Workplace Scenario
                   </p>
+
                   <h3 className="text-xl font-bold text-slate-950">
                     Meet An Office Employee
                   </h3>
@@ -690,10 +707,12 @@ export default function CloudComputingExamplesPage() {
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-emerald-700">
                     <CalendarCheck size={22} />
                   </div>
+
                   <div>
                     <p className="text-sm font-bold text-slate-900">
                       Morning — Marks Attendance
                     </p>
+
                     <p className="mt-1 text-sm leading-6 text-slate-600">
                       The employee opens the HRMS app and records attendance
                       before starting work.
@@ -707,10 +726,12 @@ export default function CloudComputingExamplesPage() {
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
                     <FileText size={22} />
                   </div>
+
                   <div>
                     <p className="text-sm font-bold text-slate-900">
                       Afternoon — Opens A Document
                     </p>
+
                     <p className="mt-1 text-sm leading-6 text-slate-600">
                       The employee accesses a work document through an online
                       service.
@@ -724,10 +745,12 @@ export default function CloudComputingExamplesPage() {
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-purple-100 text-purple-700">
                     <Clock size={22} />
                   </div>
+
                   <div>
                     <p className="text-sm font-bold text-slate-900">
                       Later — Applies For Short Leave
                     </p>
+
                     <p className="mt-1 text-sm leading-6 text-slate-600">
                       The employee submits a short-leave request through the
                       company's HRMS application.
@@ -739,12 +762,14 @@ export default function CloudComputingExamplesPage() {
 
                 <div className="flex gap-4">
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-red-100 text-red-600">
-                    <Youtube size={22} />
+                    <Play size={22} />
                   </div>
+
                   <div>
                     <p className="text-sm font-bold text-slate-900">
                       Evening — Watches YouTube
                     </p>
+
                     <p className="mt-1 text-sm leading-6 text-slate-600">
                       At home, the employee watches a video and leaves a
                       comment using the same phone.
@@ -758,6 +783,7 @@ export default function CloudComputingExamplesPage() {
                   <Cloud size={21} />
                   <p className="font-bold">The Bigger Picture</p>
                 </div>
+
                 <p className="mt-2 text-sm leading-7 text-slate-700">
                   The employee used different online services for work and
                   personal activities. This is how cloud computing becomes
@@ -786,11 +812,13 @@ export default function CloudComputingExamplesPage() {
                   <h3 className="text-base font-bold text-slate-900 group-hover:text-blue-700">
                     {link.title}
                   </h3>
+
                   <ArrowRight
                     size={18}
                     className="shrink-0 text-slate-400 group-hover:text-blue-600"
                   />
                 </div>
+
                 <p className="mt-2 text-sm leading-6 text-slate-600">
                   {link.description}
                 </p>
