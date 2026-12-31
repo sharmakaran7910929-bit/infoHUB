@@ -837,64 +837,6 @@ export default function CloudComputingExamplesPage() {
       </section>
 
       {/* Related topics */}
-      <section className="mx-auto max-w-6xl px-5 py-12 sm:px-8">
-        <div className="rounded-3xl border border-blue-200 bg-white p-6 sm:p-8">
-          <h2 className="text-xl font-bold text-slate-900">
-            Explore Related Cloud Computing Topics
-          </h2>
-          <p className="mt-2 text-sm leading-6 text-slate-600">
-            Continue learning about the concepts behind these everyday
-            services.
-          </p>
-
-          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              {
-                title: "What Is Cloud Computing?",
-                href: "/cloud/what-is-cloud-computing",
-              },
-              {
-                title: "How Does Cloud Computing Work?",
-                href: "/cloud/how-does-cloud-computing-work",
-              },
-              {
-                title: "Cloud Infrastructure",
-                href: "/cloud/cloud-infrastructure",
-              },
-              {
-                title: "Cloud Architecture",
-                href: "/cloud/cloud-architecture",
-              },
-              {
-                title: "Cloud Network Architecture",
-                href: "/cloud/cloud-network-architecture",
-              },
-              {
-                title: "Cloud Storage",
-                href: "/cloud/cloud-storage",
-              },
-              {
-                title: "Cloud Computing Security",
-                href: "/cloud/cloud-computing-security",
-              },
-            ].map((topic) => (
-              <a
-                key={topic.href}
-                href={topic.href}
-                className="group flex items-center justify-between gap-3 rounded-xl border border-slate-200 p-4 transition hover:border-blue-300 hover:bg-blue-50"
-              >
-                <span className="text-sm font-bold text-slate-700 group-hover:text-blue-700">
-                  {topic.title}
-                </span>
-                <ArrowRight
-                  size={17}
-                  className="shrink-0 text-slate-400 group-hover:text-blue-600"
-                />
-              </a>
-            ))}
-          </div>
-        </div>
-      </section>
-    </main>
+     </main>
   );
 }
