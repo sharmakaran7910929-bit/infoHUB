@@ -873,68 +873,7 @@ export default function HowCloudComputingWorksPage() {
           </section>
 
           {/* Related topics */}
-          <section>
-            <SectionHeading
-              eyebrow="Continue Exploring"
-              title="Related Cloud Computing Concepts"
-              description="Now that you understand how requests move through cloud systems, explore the technologies and services that make those systems possible."
-            />
-
-            <div className="grid gap-3 sm:grid-cols-2">
-              {[
-                {
-                  title: "What Is Cloud Computing?",
-                  description: "Understand the main concept and its purpose.",
-                  href: "/cloud/what-is-cloud-computing",
-                },
-                {
-                  title: "Cloud Infrastructure",
-                  description: "Explore the resources behind cloud services.",
-                  href: "/cloud/cloud-infrastructure",
-                },
-                {
-                  title: "Cloud Architecture",
-                  description: "Understand how cloud components are organized.",
-                  href: "/cloud/cloud-architecture",
-                },
-                {
-                  title: "Cloud Network Architecture",
-                  description: "Explore how cloud systems communicate.",
-                  href: "/cloud/cloud-network-architecture",
-                },
-                {
-                  title: "Cloud Storage",
-                  description: "Learn how remote systems store files and data.",
-                  href: "/cloud/cloud-storage",
-                },
-                {
-                  title: "Cloud Computing Security",
-                  description: "Understand protection and security responsibilities.",
-                  href: "/cloud/cloud-computing-security",
-                },
-              ].map((topic) => (
-                <Link
-                  key={topic.href}
-                  href={topic.href}
-                  className="group flex items-center justify-between gap-3 rounded-xl border border-slate-200 p-4 transition hover:border-blue-300 hover:bg-blue-50/50"
-                >
-                  <div>
-                    <h3 className="text-sm font-bold text-slate-900 group-hover:text-blue-700">
-                      {topic.title}
-                    </h3>
-                    <p className="mt-1 text-xs leading-6 text-slate-500">
-                      {topic.description}
-                    </p>
-                  </div>
-                  <ArrowRight
-                    size={17}
-                    className="shrink-0 text-slate-400 transition group-hover:translate-x-1 group-hover:text-blue-600"
-                  />
-                </Link>
-              ))}
-            </div>
-          </section>
-
+         
           {/* Final visualization */}
           <section id="visualization" className="scroll-mt-28">
             <SectionHeading
@@ -1084,13 +1023,7 @@ export default function HowCloudComputingWorksPage() {
               result is delivered back to your device.
             </p>
 
-            <Link
-              href="/cloud/cloud-infrastructure"
-              className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-blue-700 hover:text-blue-900"
-            >
-              Explore Cloud Infrastructure
-              <ArrowRight size={16} />
-            </Link>
+            
           </section>
         </article>
       </div>
